@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# Office/Word Lock files
+~$*
+
+# OS Generated
+.DS_Store
+Thumbs.db
